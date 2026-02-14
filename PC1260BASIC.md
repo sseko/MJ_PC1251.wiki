@@ -135,7 +135,7 @@
 2. 123.5.55555556E-01
 3. ABCDEF123.
 4. ABCDEF123,VWXYZ5.5555555<br>
-　56E-01
+56E-01
 
 ### LPRINT
 * プリンターに出力します
@@ -170,8 +170,8 @@
 
 1. 10
 2. ABCDEF
-3. ABCDEF　　　　　　　　　XUZ<br>
-　　　　　　　　　10.　　　　　　　　　20.
+3. ABCDEF　　　　　　XUZ<br>
+　　　10.　　　　　　　　　20.
 4. XYZABCDEF
 5. XYZABCDEF200.
 
