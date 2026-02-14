@@ -47,6 +47,23 @@
 100 IF A>B OR C=D THEN 230
 ```
 
+## 入出力
+
+### AREAD
+### CURSOR
+### DATA
+### INPUT
+### INPUT#
+### LPRINT
+### PAUSE
+### PRINT
+### PRINT#
+### READ
+### RESTORE
+### USING
+### WAIT
+
+
 ## コマンド
 
 ### RUN
