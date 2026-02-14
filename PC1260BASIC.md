@@ -116,9 +116,48 @@
 50 INPUT "X=?";X,"Y=?";Y
 ```
 
-### LPRINT
-### PAUSE
 ### PRINT
+### LPRINT
+* プリンターに出力します
+* 以下のようなバリエーションがあります
+* LPRINTでは";"は使えないことに注意してください
+
+```
+10 A=10:B=20:X$="ABCD":Y$="XYZ"
+20 LPRINT A
+30 LPRINT X$
+40 LPRINT A,B,X$,Y$
+50 LPRINT X$:A:B
+60 LPRINT
+70 LPRINT A*B:
+80 LPRINT Y$
+```
+
+### PAUSE
+* プログラムを一時停止します（約0.8秒）
+
+```
+10 A=10:B=20:X$="ABCDEF":Y$="XYZ"
+20 PAUSE A
+30 PAUSE X$
+40 PAUSE X$,Y$,A,B
+50 PAUSE Y$;X$;
+60 PAUSE A*B
+```
+
+* 上記プログラムを実行すると表示は以下のように変化します。
+* 50の行末に";"を付けていますのでその後の表示はその後ろに追加されます
+
+1. 10
+2. ABCDEF
+3. ABCDEF    XUZ<br>
+     10       20
+4. XYZABCDEF
+5. XYZABCDEF200.
+
+
+
+
 ### RESTORE
 ### USING
 ### WAIT
@@ -171,9 +210,10 @@
 120 "LBL1":PRINT"LBL1"
 ```
 
-### GOSUB
+### GOSUB / RETURN
 * 行番号または指定されたラベルのサブルーチンにジャンプします。
 * メインプログラムとサブルーチンの間にはENDを入れるのが望ましい。（入れないとそのままサブルーチンに入ってしまいます）
+* RETURN で呼び出し元に戻ります
 
 ```
 10 GOSUB 100
@@ -198,9 +238,42 @@
 ```
 
 ### ON ... GOSUB
+* ON の後に続く数字が1,2,3,4,...でサブルーチンをふりわけます
+* ON に続く数字が指定された数より大きい場合やマイナスの場合はサブルーチンに飛ばすに次の行を実行します
+
+```
+10 INPUT A
+20 ON A GOSUB 100,200,300
+30 PRINT "NO"
+40 END
+100 PRINT "FIRST"
+110 RETURN
+200 PRINT "SECOND"
+210 RETURN
+300 PRINT "THIRD"
+310 RETURN
+```
+
 ### ON ... GOTO
-### RETURN
+* ON の後に続く数字が1,2,3,4,...によってジャンプ先がかわります
+* ON に続く数字が指定された数より大きい場合やマイナスの場合は次の行を実行します
+
+```
+10 INPUT A
+20 ON A GOTO 100,200,300
+30 PRINT "NO"
+40 GOTO 900
+100 PRINT "FIRST"
+110 GOTO 900
+200 PRINT "SECOND"
+210 GOTO 900
+300 PRINT "THIRD"
+310 GOTO 900
+900 END
+```
+
 ### STOP
+* プログラムを停止します
 
 ## 関数
 
@@ -211,6 +284,18 @@
 10 A=5
 20 BEEP 3
 30 BEEP A
+```
+
+### LET
+* 後に続く計算をします
+* 単体の計算の場合は省略できます
+* IF文のTHENの後に計算をする場合は省略できません
+
+```
+10 I-10
+20 A=5*I
+30 X$=STR$(A)
+40 IF I>10 THEN LET Y$=X$+".00"
 ```
 
 ### PASS
