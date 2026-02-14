@@ -61,6 +61,16 @@
 ### USING
 ### WAIT
 
+## 制御系
+
+### END
+### FOR ... TO ... STEP
+### GOSUB
+### IF ... THEN
+### ON ... GOSUB
+### ON ... GOTO
+### RETURN
+### STOP
 
 ## コマンド
 
