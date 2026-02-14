@@ -72,6 +72,9 @@
 30 CURSOR 12:PRINT "BCDE"
 40 CURSOR 34:PRINT "HJKL"
 ```
+
+* 以下のようにするとメッセージの中で入力ができます
+
 ```
 10 WAIT 0
 20 PRINT "COST____VOLUME__PRICE"
