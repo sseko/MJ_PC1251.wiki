@@ -103,6 +103,40 @@
 80 END
 ```
 
+### RESTORE
+* DATA / READ は最初から順に読み込みますがこのRESTOREで順番を変えることができます
+* 引数に何も指定しない場合は最初から読み込みます
+* 引数に行番号を指定するとその行番号から順に読み込みます
+
+```
+10 DIM B(10)
+20 WAIT 32
+30 FOR I=1 TO 10
+40 RESTORE
+50 READ B(I)
+60 PRINT B(I)*I;
+70 NEXT I
+80 DATA 20
+90 END
+```
+```
+10 DIM B(10)
+20 WAIT 32
+30 RESTORE 100
+40 FOR I=1 TO 3
+50 READ B(I)
+60 PRINT B(I)*I;
+70 NEXT I
+80 DATA 20
+90 DATA 30
+100 DATA 40
+110 DATA 50
+120 DATA 60
+130 DATA 70
+140 DATA 80
+150 END
+```
+
 ### INPUT
 * 入力をうながし文字列または数値を入力します
 * 入力用のメッセージを表示することができます
@@ -175,10 +209,6 @@
 4. XYZABCDEF
 5. XYZABCDEF200.
 
-
-
-
-### RESTORE
 ### USING
 ### WAIT
 ### INKEY$
@@ -319,7 +349,15 @@
 ```
 
 ### PASS
+
 ### REM
+* 何も処理しません
+* この行は無視されますので注釈等を書くことができます
+
+```
+10 REM THIS LINE HAS NO EFFECT
+```
+
 ### RANDOM
 ### ABS
 ### ACS
