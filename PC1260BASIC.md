@@ -433,23 +433,23 @@
 10 RANDOM
 20 X=RND 10
 ```
-## そのほか使える関数は以下の通りです
+### その他の関数
 
-### ABS
-### ACS
-### ASN
-### ATN
-### COS
-### DEG
-### DMS
-### EXP
-### INT
-### LN
-### LOG
-### SGN
-### SIN
-### SQR
-### TAN
+* ABS
+* ACS
+* ASN
+* ATN
+* COS
+* DEG
+* DMS
+* EXP
+* INT
+* LN
+* LOG
+* SGN
+* SIN
+* SQR
+* TAN
 
 ## コマンド
 * コマンドはプログラム内ではなくプログラムを制御するなどプログラム外部から入力するコマンドです
