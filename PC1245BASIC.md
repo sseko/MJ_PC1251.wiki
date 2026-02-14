@@ -153,20 +153,14 @@
 
 ```
 10 A=123:B=5/9:X$="ABCDEF":Y$="VWXYZ"
-20 PRINT X$,B
 30 PRINT A;B
-40 PRINT X$;A;
-50 PRINT Y$;B
+40 PRINT X$;A
 ```
 
 * 上記プログラムを実行すると表示は以下のように変化します。
-* 40の行末に";"を付けていますのでその後の表示はその後ろに追加されます
 
-1. ABCDEF　　　　　　5.55555E-01
-2. 123.5.55555556E-01
-3. ABCDEF123.
-4. ABCDEF123,VWXYZ5.5555555<br>
-56E-01
+1. 123.5.55555556E-01
+2. ABCDEF123.
 
 ### LPRINT
 * プリンターに出力します
@@ -191,20 +185,14 @@
 10 A=10:B=20:X$="ABCDEF":Y$="XYZ"
 20 PAUSE A
 30 PAUSE X$
-40 PAUSE X$,Y$,A,B
-50 PAUSE Y$;X$;
-60 PAUSE A*B
+40 PAUSE Y$;X$
 ```
 
 * 上記プログラムを実行すると表示は以下のように変化します。
-* 50の行末に";"を付けていますのでその後の表示はその後ろに追加されます
 
 1. 10
 2. ABCDEF
-3. ABCDEF　　　　　　XUZ<br>
-　　　10.　　　　　　　　　20.
-4. XYZABCDEF
-5. XYZABCDEF200.
+3. XYZABCDEF
 
 ### USING
 * 表示フォーマットを指定します
