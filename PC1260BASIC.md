@@ -394,6 +394,8 @@
 ```
 10 REM THIS LINE HAS NO EFFECT
 ```
+### PI
+* 10桁の円周率（3.141592654）
 
 ### RANDOM
 ### ABS
