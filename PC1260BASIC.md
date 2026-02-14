@@ -101,8 +101,8 @@ CSAVE "filename","password"
 ```
 
 ### MERGE
-### PRINT #
-### INPUT #
+### PRINT#
+### INPUT#
 ### CHAIN
 
 ## 
