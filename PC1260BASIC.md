@@ -67,6 +67,16 @@
 
 ### END
 ### FOR ... TO ... STEP
+
+### GOTO
+* 行番号または指定されたラベルにジャンプします。
+
+```
+100 GOTO 110
+110 GOTO "LBL1"
+120 "LBL1":PRINT"LBL1"
+```
+
 ### GOSUB
 ### IF ... THEN
 ### ON ... GOSUB
