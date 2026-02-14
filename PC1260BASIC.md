@@ -61,6 +61,12 @@
 ## 入出力
 
 ### CURSOR
+* スクリーン上の表示位置を指定します。
+* ２行表示の対応する位置は以下の通り
+
+<img width="1280" height="720" alt="cursol" src="https://github.com/user-attachments/assets/3c4dea16-76ce-4784-87e7-f24a4f31abe2" />
+
+
 ### DATA
 ### INPUT
 ### LPRINT
@@ -71,7 +77,15 @@
 ### USING
 ### WAIT
 ### INKEY$
+
 ### CLS
+* 画面を消去します
+
+```
+10 PRINT "TEST"
+20 CLS
+30 PRINT "HELLO"
+```
 
 ## 制御系
 
