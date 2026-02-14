@@ -150,8 +150,8 @@
 
 1. 10
 2. ABCDEF
-3. ABCDEF    XUZ<br>
-     10       20
+3. ABCDEF______________XUZ<br>
+   _______10___________20
 4. XYZABCDEF
 5. XYZABCDEF200.
 
