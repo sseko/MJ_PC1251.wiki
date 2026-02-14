@@ -63,7 +63,8 @@
 ### CURSOR
 * スクリーン上の表示位置を指定します。
 * ２行表示の対応する位置は以下の通り
-<img width="1107" height="163" alt="cursol2" src="https://github.com/user-attachments/assets/9e1b82aa-17ab-4199-b134-c29d061e6e98" />
+
+<img width="800" alt="cursol2" src="https://github.com/user-attachments/assets/9e1b82aa-17ab-4199-b134-c29d061e6e98" />
 
 ### DATA
 ### INPUT
