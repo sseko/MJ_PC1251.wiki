@@ -66,6 +66,13 @@
 
 <img width="800" alt="cursol2" src="https://github.com/user-attachments/assets/9e1b82aa-17ab-4199-b134-c29d061e6e98" />
 
+```
+10 CURSOR 4 :PRINT "A"
+20 CURSOR 22:PRINT "FG"
+30 CURSOR 12:PRINT "BCDE"
+40 CURSOR 34:PRINT "HJKL"
+```
+
 ### DATA
 ### INPUT
 ### LPRINT
