@@ -12,3 +12,71 @@
 10 DIM T(5)
 20 DIM U(10,5)
 ```
+
+## 演算子
+
+### 比較演算子
+* '>' 左辺が右辺より大きい
+* '>=' 左辺が右辺以上
+* '<' 右辺が左辺より大きい
+* '<=' 右辺が左辺以上
+* '=' 左辺と右辺が等しい（Cなどの == と同じ)
+* '<>' 左辺と右辺が不一致（Cなどの != と同じ）
+* 例
+
+```
+100 IF A>B THEN 230
+110 IF A$="TEST" THEN 240
+```
+
+### 論理演算子
+* AND,OR,NOT
+* 例
+
+```
+100 IF A>B OR C=D THEN 230
+```
+
+## コマンド
+
+### RUN
+### NEW
+### RADIAN
+### LIST
+### LLIST
+### CLOAD
+* カセットからプログラムをロードする
+* 例
+
+```
+CLOAD
+CLOAD "filename"
+```
+
+### CLOAD?
+* カセットに保存されたプログラムと本体のプログラムの一致を確認する
+* 例
+
+```
+CLOAD?
+CLOAD? "filename"
+```
+
+### CSAVE
+* カセットにプログラムを保存する
+* 例
+
+```
+CSAVE
+CSAVE "filename"
+CSAVE "password"
+CSAVE "filename","password"
+```
+
+### MERGE
+### PRINT #
+### INPUT #
+### CHAIN
+
+## 
+
