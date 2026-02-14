@@ -53,11 +53,9 @@
 ### CURSOR
 ### DATA
 ### INPUT
-### INPUT#
 ### LPRINT
 ### PAUSE
 ### PRINT
-### PRINT#
 ### READ
 ### RESTORE
 ### USING
