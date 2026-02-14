@@ -60,6 +60,8 @@
 ### RESTORE
 ### USING
 ### WAIT
+### INKEY$
+### CLS
 
 ## 制御系
 
@@ -72,10 +74,34 @@
 ### RETURN
 ### STOP
 
+## 関数
+
+### BEEP
+### PASS
+### REM
+### RANDOM
+### ABS
+### ACS
+### ASN
+### ATN
+### COS
+### DEG
+### DMS
+### EXP
+### INT
+### LN
+### LOG
+### RND
+### SGN
+### SIN
+### SQR
+### TAN
+
 ## コマンド
 
 ### RUN
 ### NEW
+### MEM
 ### RADIAN
 ### LIST
 ### LLIST
