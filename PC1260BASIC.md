@@ -64,7 +64,7 @@
 * スクリーン上の表示位置を指定します。
 * ２行表示の対応する位置は以下の通り
 
-<img width="1280" height="720" alt="cursol" src="https://github.com/user-attachments/assets/3c4dea16-76ce-4784-87e7-f24a4f31abe2" />
+<img width="1280" height="720" alt="cursol" src="https://github.com/user-attachments/assets/9b11a88a-0bb1-46ed-8dec-b0cd93eb9172" />
 
 
 ### DATA
